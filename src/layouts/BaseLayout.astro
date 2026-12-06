@@ -121,6 +121,12 @@ const extraLd: object[] = Array.isArray(jsonLd)
   ? [jsonLd]
   : [];
 const allLd = [...baseLdBlocks, ...extraLd];
+
+// Title handling (2026-12-06): <title> keeps the site suffix for SEO, but avoid
+// the duplicated "HK Pet Portal | HK Pet Portal" case; og/twitter use the bare
+// title because IG/FB link titles auto-fill from og:title.
+const SITE_NAME = 'HK Pet Portal';
+const pageTitle = title.includes(SITE_NAME) ? title : `${title} | ${SITE_NAME}`;
 ---
 
 <!DOCTYPE html>
@@ -128,7 +134,7 @@ const allLd = [...baseLdBlocks, ...extraLd];
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>{title} | HK Pet Portal</title>
+    <title>{pageTitle}</title>
     <meta name="description" content={resolvedDescription} />
     <link rel="canonical" href={fullUrl} />
 
@@ -144,20 +150,20 @@ const allLd = [...baseLdBlocks, ...extraLd];
     <!-- Open Graph (Phase 0 Batch 2) -->
     <meta property="og:type" content={ogType} />
     <meta property="og:site_name" content="HK Pet Portal" />
-    <meta property="og:title" content={`${title} | HK Pet Portal`} />
+    <meta property="og:title" content={title} />
     <meta property="og:description" content={resolvedDescription} />
     <meta property="og:url" content={fullUrl} />
     <meta property="og:image" content={ogImageUrl} />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content={`${title} | HK Pet Portal`} />
+    <meta property="og:image:alt" content={title} />
     <meta property="og:locale" content={resolvedLocale} />
     {ogType === 'article' && publishedTime && <meta property="article:published_time" content={publishedTime} />}
     {ogType === 'article' && modifiedTime && <meta property="article:modified_time" content={modifiedTime} />}
 
     <!-- Twitter card (Phase 0 Batch 2) -->
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content={`${title} | HK Pet Portal`} />
+    <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={resolvedDescription} />
     <meta name="twitter:image" content={ogImageUrl} />
 
