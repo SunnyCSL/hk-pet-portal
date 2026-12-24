@@ -60,12 +60,6 @@
       "咖啡"
     ]
   },
-  "1010": {
-    "source": "name-infer",
-    "types": [
-      "咖啡"
-    ]
-  },
   "1012": {
     "source": "name-infer",
     "types": [
@@ -152,12 +146,6 @@
       "茶餐廳"
     ]
   },
-  "1050": {
-    "source": "name-infer",
-    "types": [
-      "西餐"
-    ]
-  },
   "1051": {
     "source": "name-infer",
     "types": [
@@ -168,12 +156,6 @@
     "source": "name-infer",
     "types": [
       "咖啡"
-    ]
-  },
-  "1053": {
-    "source": "name-infer",
-    "types": [
-      "茶餐廳"
     ]
   },
   "1054": {
@@ -346,10 +328,70 @@
       "茶餐廳"
     ]
   },
+  "1126": {
+    "source": "name-infer",
+    "types": [
+      "茶餐廳"
+    ]
+  },
+  "1128": {
+    "source": "name-infer",
+    "types": [
+      "咖啡"
+    ]
+  },
+  "1131": {
+    "source": "name-infer",
+    "types": [
+      "甜品／烘焙"
+    ]
+  },
+  "1133": {
+    "source": "name-infer",
+    "types": [
+      "咖啡"
+    ]
+  },
+  "1134": {
+    "source": "name-infer",
+    "types": [
+      "西餐"
+    ]
+  },
+  "1136": {
+    "source": "name-infer",
+    "types": [
+      "日式"
+    ]
+  },
+  "1137": {
+    "source": "name-infer",
+    "types": [
+      "咖啡"
+    ]
+  },
   "114": {
     "source": "name-infer",
     "types": [
       "粥品"
+    ]
+  },
+  "1141": {
+    "source": "name-infer",
+    "types": [
+      "咖啡"
+    ]
+  },
+  "1142": {
+    "source": "name-infer",
+    "types": [
+      "咖啡"
+    ]
+  },
+  "1143": {
+    "source": "name-infer",
+    "types": [
+      "甜品／烘焙"
     ]
   },
   "116": {
@@ -619,19 +661,7 @@
       "茶餐廳"
     ]
   },
-  "221": {
-    "source": "name-infer",
-    "types": [
-      "咖啡"
-    ]
-  },
   "222": {
-    "source": "name-infer",
-    "types": [
-      "咖啡"
-    ]
-  },
-  "227": {
     "source": "name-infer",
     "types": [
       "咖啡"
@@ -650,12 +680,6 @@
     ]
   },
   "232": {
-    "source": "name-infer",
-    "types": [
-      "咖啡"
-    ]
-  },
-  "233": {
     "source": "name-infer",
     "types": [
       "咖啡"
@@ -797,12 +821,6 @@
     ]
   },
   "283": {
-    "source": "name-infer",
-    "types": [
-      "咖啡"
-    ]
-  },
-  "284": {
     "source": "name-infer",
     "types": [
       "咖啡"
@@ -1193,6 +1211,12 @@
       "酒吧"
     ]
   },
+  "508": {
+    "source": "name-infer",
+    "types": [
+      "酒吧"
+    ]
+  },
   "512": {
     "source": "name-infer",
     "types": [
@@ -1248,18 +1272,6 @@
     ]
   },
   "534": {
-    "source": "name-infer",
-    "types": [
-      "茶餐廳"
-    ]
-  },
-  "536": {
-    "source": "name-infer",
-    "types": [
-      "茶餐廳"
-    ]
-  },
-  "539": {
     "source": "name-infer",
     "types": [
       "茶餐廳"
@@ -1586,12 +1598,6 @@
       "茶餐廳"
     ]
   },
-  "703": {
-    "source": "name-infer",
-    "types": [
-      "茶餐廳"
-    ]
-  },
   "705": {
     "source": "name-infer",
     "types": [
@@ -1669,12 +1675,6 @@
     "source": "name-infer",
     "types": [
       "咖啡"
-    ]
-  },
-  "739": {
-    "source": "name-infer",
-    "types": [
-      "西餐"
     ]
   },
   "744": {
@@ -1919,7 +1919,7 @@
   "86": {
     "source": "name-infer",
     "types": [
-      "粉麵"
+      "茶餐廳"
     ]
   },
   "87": {

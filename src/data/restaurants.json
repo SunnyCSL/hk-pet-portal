@@ -576,8 +576,8 @@
   "id": 85
  },
  {
-  "name_en": "曾三仙米線(元朗店)",
-  "name_zh": "曾三仙米線(元朗店)",
+  "name_en": "樂冰室",
+  "name_zh": "樂冰室",
   "district": "元朗區",
   "address": "新界元朗西菁街10號好順泰大廈地下16及17號鋪",
   "license_no": "2294809183",
@@ -1568,8 +1568,8 @@
   "id": 218
  },
  {
-  "name_en": "Bythetray",
-  "name_zh": "盤子工房",
+  "name_en": "By the o",
+  "name_zh": "圓圈社",
   "district": "屯門區",
   "address": "新界屯門建生邨建生購物中心地下125號鋪",
   "license_no": "3193802554",
@@ -1586,26 +1586,10 @@
  {
   "name_en": "Cafe 100%",
   "name_zh": "百份百餐廳",
-  "district": "沙田區",
-  "address": "新界沙田水泉澳邨水泉澳廣場2樓205號鋪",
-  "license_no": "2297809290",
-  "id": 221
- },
- {
-  "name_en": "Cafe 100%",
-  "name_zh": "百份百餐廳",
   "district": "九龍城區",
   "address": "九龍紅磡黃埔花園12期地下41號鋪",
   "license_no": "2252806975",
   "id": 222
- },
- {
-  "name_en": "CAFE 100%",
-  "name_zh": "百份百餐廳",
-  "district": "荃灣區",
-  "address": "新界荃灣楊屋道1號荃新天地地下G23號鋪",
-  "license_no": "2292810040",
-  "id": 227
  },
  {
   "name_en": "CAFE B",
@@ -1630,14 +1614,6 @@
   "address": "香港筲箕灣東大街14至22號東旺樓地下B鋪",
   "license_no": "2211801148",
   "id": 232
- },
- {
-  "name_en": "Cafe de Coral",
-  "name_zh": "大家樂",
-  "district": "荃灣區",
-  "address": "新界荃灣楊屋道138號樂悠居地下1號及7B號鋪",
-  "license_no": "2292809347",
-  "id": 233
  },
  {
   "name_en": "CAFE LOCOMOTIVE CONTEMPORARY VIETNAMESE",
@@ -1968,8 +1944,8 @@
   "id": 283
  },
  {
-  "name_en": "Coffee Bunnies",
-  "name_zh": "Coffee Bunnies",
+  "name_en": "The Regulars",
+  "name_zh": "The Regulars",
   "district": "灣仔區",
   "address": "香港大坑施弼街6及7號 地下及閣樓B鋪",
   "license_no": "3112809068",
@@ -2078,14 +2054,6 @@
   "address": "九龍油麻地茂林街16-18號茂林商業大廈地下&閣樓",
   "license_no": "2261809004",
   "id": 298
- },
- {
-  "name_en": "CYPRIUM",
-  "name_zh": "CYPRIUM",
-  "district": "沙田區",
-  "address": "新界沙田石門 安群街3號  京瑞廣場1期 1樓133,135鋪",
-  "license_no": "2297805809",
-  "id": 299
  },
  {
   "name_en": "DAB-PA",
@@ -3352,14 +3320,6 @@
   "id": 477
  },
  {
-  "name_en": "LA VACHE!",
-  "name_zh": "LA VACHE!",
-  "district": "油尖區",
-  "address": "九龍尖沙咀赫德道12-14號 赫德大廈地下B舖",
-  "license_no": "2261220953",
-  "id": 478
- },
- {
   "name_en": "LA VACHE !",
   "name_zh": "LA VACHE !",
   "district": "中西區",
@@ -3560,8 +3520,8 @@
   "id": 507
  },
  {
-  "name_en": "Mansons Lot",
-  "name_zh": "Mansons Lot",
+  "name_en": "SAM's KITCHEN & BAR",
+  "name_zh": "SAM's KITCHEN & BAR",
   "district": "灣仔區",
   "address": "香港灣仔汕頭街1-3號地下及閣樓",
   "license_no": "3112806546",
@@ -3606,22 +3566,6 @@
   "address": "香港銅鑼灣軒尼詩道500號希慎廣場3樓 302, 304-305, 303A 及 303B 號舖",
   "license_no": "2212823417",
   "id": 515
- },
- {
-  "name_en": "McDonald's",
-  "name_zh": "McDonald's",
-  "district": "西貢區",
-  "address": "新界西貢 第215約1007地段 西貢花園1,2及3號鋪地下及鋪前露天茶座",
-  "license_no": "2298001176",
-  "id": 519
- },
- {
-  "name_en": "McDonald's Restaurant",
-  "name_zh": "麥當勞餐廳",
-  "district": "離島區",
-  "address": "香港大嶼山愉景灣愉景廣場A座地下G02號鋪",
-  "license_no": "2217800235",
-  "id": 521
  },
  {
   "name_en": "MEDIUM RARE STEAK",
@@ -3710,22 +3654,6 @@
   "address": "新界大埔優景里63號SILICON LANE 地下3號鋪",
   "license_no": "2295804103",
   "id": 534
- },
- {
-  "name_en": "MILK CAFE",
-  "name_zh": "牛奶冰室",
-  "district": "沙田區",
-  "address": "新界沙田沙田正街2-8號新城市廣場三期3樓A311號鋪",
-  "license_no": "2297810629",
-  "id": 536
- },
- {
-  "name_en": "MILK CAFE",
-  "name_zh": "牛奶冰室",
-  "district": "九龍城區",
-  "address": "九龍紅磡馬頭圍道56號地下",
-  "license_no": "2252810570",
-  "id": 539
  },
  {
   "name_en": "Ming Garden Restaurant",
@@ -4675,7 +4603,7 @@
   "name_en": "Ruên",
   "name_zh": "Ruên",
   "district": "油尖區",
-  "address": "九龍尖沙咀東麼地道66號 尖沙咀中心地下G38-G39及G45-G48號鋪",
+  "address": "九龍尖沙咀東麼地道66號 尖沙咀中心地下G38-G39及G45-G48號鋪 及鋪側露天座位",
   "license_no": "2261823655",
   "id": 685
  },
@@ -4760,8 +4688,8 @@
   "id": 696
  },
  {
-  "name_en": "Seiso Cafe",
-  "name_zh": "四嫂冰室",
+  "name_en": "April Ice Cafes",
+  "name_zh": "四月冰室",
   "district": "荃灣區",
   "address": "新界荃灣馬灣馬灣大街東村11號地下",
   "license_no": "3192802946",
@@ -4806,14 +4734,6 @@
   "address": "新界白石角香港科學園17W大樓地下RT-G01單位",
   "license_no": "2297808419",
   "id": 702
- },
- {
-  "name_en": "Shan Chai Kee Restaurant",
-  "name_zh": "深仔記茶餐廳",
-  "district": "油尖區",
-  "address": "九龍尖沙咀亞士厘道29-39號九龍中心地下A舖",
-  "license_no": "2261812192",
-  "id": 703
  },
  {
   "name_en": "She Says",
@@ -5070,14 +4990,6 @@
   "address": "香港中環堅道51號地下及閣樓及低層地下",
   "license_no": "3118801084",
   "id": 738
- },
- {
-  "name_en": "Steakhouse",
-  "name_zh": "牛扒屋",
-  "district": "九龍城區",
-  "address": "九龍土瓜灣長寧街29號地下",
-  "license_no": "3152802148",
-  "id": 739
  },
  {
   "name_en": "STILL",
@@ -7008,14 +6920,6 @@
   "id": 1009
  },
  {
-  "name_en": "CAFE 100% & Chicken Factory",
-  "name_zh": "百份百餐廳 & Chicken Factory",
-  "district": "深水埗區",
-  "address": "九龍深水埗深旺道28號 V WALK 2樓L2-116 號舖",
-  "license_no": "2263808148",
-  "id": 1010
- },
- {
   "name_en": "CHEEK-TO-CHEEK",
   "name_zh": "CHEEK-TO-CHEEK",
   "district": "中西區",
@@ -7320,22 +7224,6 @@
   "id": 1048
  },
  {
-  "name_en": "McDonald's",
-  "name_zh": "McDonald's",
-  "district": "屯門區",
-  "address": "新界青山灣青山公路香港黃金海岸購物商場 R6及F9號 商舖及舖旁露天茶座",
-  "license_no": "2293001126",
-  "id": 1049
- },
- {
-  "name_en": "Medium Rare Steak",
-  "name_zh": "岩盤牛扒",
-  "district": "荃灣區",
-  "address": "新界荃灣西樓角路1-17號新領域廣場 1樓102號鋪",
-  "license_no": "2292808690",
-  "id": 1050
- },
- {
   "name_en": "MENYA YAMASHITA",
   "name_zh": "麵家山下",
   "district": "北區",
@@ -7350,14 +7238,6 @@
   "address": "新界馬鞍山保泰街16號WE GO MALL地下G02號鋪",
   "license_no": "2297806705",
   "id": 1052
- },
- {
-  "name_en": "Milk Cafe",
-  "name_zh": "牛奶冰室",
-  "district": "深水埗區",
-  "address": "九龍西九龍荔盈街10號 SOHO WEST 1樓105號鋪",
-  "license_no": "2263809354",
-  "id": 1053
  },
  {
   "name_en": "MINT THAI HOUSE",
@@ -7880,7 +7760,7 @@
   "id": 1118
  },
  {
-  "name_en": "豐盛閣",
+  "name_en": "Harvest Restaurant",
   "name_zh": "豐盛閣",
   "district": "荃灣區",
   "address": "新界荃灣馬灣珀欣路 馬灣公園挪亞度假酒店 低層地下(A部份)及露天茶座",
@@ -7934,5 +7814,157 @@
   "address": "新界屯門紫田路35號A座地下(大部份)及鋪前露天座位丈量約份 第132約地段第603號",
   "license_no": "2293801401",
   "id": 1125
+ },
+ {
+  "name_en": "荷里活冰室",
+  "name_zh": "荷里活冰室",
+  "district": "沙田區",
+  "address": "新界馬鞍山保泰街16號 WE GO MALL 1樓 110B號鋪",
+  "license_no": "2297810814",
+  "id": 1126
+ },
+ {
+  "name_en": "愛味道",
+  "name_zh": "I TASTY",
+  "district": "沙田區",
+  "address": "新界白石角大埔市地段第171號香港科學園1期1E大樓地下 S003C單位",
+  "license_no": "2297811039",
+  "id": 1127
+ },
+ {
+  "name_en": "AH JENG’S COFFEE CLUB",
+  "name_zh": "咖啡呀唔該",
+  "district": "中西區",
+  "address": "香港第二街1號東祥大廈地下B舖",
+  "license_no": "3118809699",
+  "id": 1128
+ },
+ {
+  "name_en": "ART OF CANTON",
+  "name_zh": "粵藝館",
+  "district": "油尖區",
+  "address": "九龍尖沙咀海港城海運大廈3樓OT310號舖",
+  "license_no": "2261821598",
+  "id": 1129
+ },
+ {
+  "name_en": "BASMATI",
+  "name_zh": "BASMATI",
+  "district": "中西區",
+  "address": "香港干諾道中137-139號 三台大廈1樓",
+  "license_no": "2213066983",
+  "id": 1130
+ },
+ {
+  "name_en": "Beans Bakery Cafe",
+  "name_zh": "Beans Bakery Cafe",
+  "district": "深水埗區",
+  "address": "九龍深水埗深旺道28號V WALK地下 G-19號舖",
+  "license_no": "2263809877",
+  "id": 1131
+ },
+ {
+  "name_en": "BLACK SUGAR",
+  "name_zh": "BLACK SUGAR",
+  "district": "九龍城區",
+  "address": "九龍太平道8號地下",
+  "license_no": "3152802519",
+  "id": 1132
+ },
+ {
+  "name_en": "COZY COFFEE",
+  "name_zh": "COZY COFFEE",
+  "district": "荃灣區",
+  "address": "新界荃灣 白田壩街45號  南豐紗廠 1樓117號鋪",
+  "license_no": "2292807004",
+  "id": 1133
+ },
+ {
+  "name_en": "JASPAS BAR & GRILL",
+  "name_zh": "JASPAS BAR & GRILL",
+  "district": "西貢區",
+  "address": "新界西貢 沙咀徑13號地下及鋪前露天茶座",
+  "license_no": "2298000784",
+  "id": 1134
+ },
+ {
+  "name_en": "Katachi",
+  "name_zh": "形",
+  "district": "旺角區",
+  "address": "九龍旺角奶路臣街11號 遠東旺角銀行大廈3樓B鋪",
+  "license_no": "2262816003",
+  "id": 1135
+ },
+ {
+  "name_en": "KOUDA Japanese Restaurant",
+  "name_zh": "香田日式料理",
+  "district": "旺角區",
+  "address": "九龍太子道西193號帝京酒店1樓(部份)",
+  "license_no": "2262809719",
+  "id": 1136
+ },
+ {
+  "name_en": "Kuri Cafe",
+  "name_zh": "Kuri Cafe",
+  "district": "觀塘區",
+  "address": "九龍牛頭角道3號 得寶花園得寶商場地下T104A及T104B舖",
+  "license_no": "3151802770",
+  "id": 1137
+ },
+ {
+  "name_en": "Ruby Tuesday",
+  "name_zh": "Ruby Tuesday",
+  "district": "油尖區",
+  "address": "九龍尖沙咀河內道18號 K11 ART MALL 第三層 313 號舖",
+  "license_no": "2261818701",
+  "id": 1138
+ },
+ {
+  "name_en": "Terrace In Seaside",
+  "name_zh": "Terrace In Seaside",
+  "district": "油尖區",
+  "address": "九龍尖沙咀海港城海運大廈第二層 OT233 舖",
+  "license_no": "2261821039",
+  "id": 1139
+ },
+ {
+  "name_en": "Terrace In Seaside (7)",
+  "name_zh": "Terrace In Seaside (7)",
+  "district": "深水埗區",
+  "address": "九龍九龍塘達之路 80 號 又一城 LG2 層 LG2-26 舖",
+  "license_no": "2263809187",
+  "id": 1140
+ },
+ {
+  "name_en": "The Coffee Academics",
+  "name_zh": "The Coffee Academics",
+  "district": "南區",
+  "address": "香港淺水灣海灘道26-30號THE PULSE 1樓108號 舖",
+  "license_no": "2215801526",
+  "id": 1141
+ },
+ {
+  "name_en": "TOP LIFE CAFE",
+  "name_zh": "TOP LIFE CAFE",
+  "district": "九龍城區",
+  "address": "九龍土瓜灣馬頭角道50號迎豐1樓(A部份)",
+  "license_no": "2252808698",
+  "id": 1142
+ },
+ {
+  "name_en": "YONNA YONNA Gelato",
+  "name_zh": "YONNA YONNA Gelato",
+  "district": "九龍城區",
+  "address": "九龍啟德沐翠街12號雙子匯第二期地下G16號鋪",
+  "license_no": "3152804199",
+  "id": 1143
+ },
+ {
+  "name_en": "Zen By Tera",
+  "name_zh": "Zen By Tera",
+  "district": "沙田區",
+  "address": "新界沙田馬鞍山新港城中心2樓2130號鋪",
+  "license_no": "2297811066",
+  "id": 1144
  }
 ]
